@@ -1,4 +1,5 @@
-build/
+build/*
+!build/randkb-debug.apk
 *.iml
 .gradle/
 local.properties
