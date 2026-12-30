@@ -38,7 +38,7 @@ src/                 Java 源码
 
 ## 许可
 
-本项目使用 MIT 许可，见 [LICENSE](LICENSE)。拼音词库数据来自 MIT 许可的 pypinyin 与 jieba，声明见 `assets/dictionary/NOTICE.txt`。
+本项目使用 GNU General Public License v3.0（GPL-3.0）许可，见 [LICENSE](LICENSE)。完整源码随仓库提供；修改后再分发需同样以 GPL-3.0 开源。拼音词库数据来自 MIT 许可的 pypinyin 与 jieba，声明见 `assets/dictionary/NOTICE.txt`（MIT 与 GPL-3.0 兼容）。
 
 ## 隐私
 
