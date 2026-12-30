@@ -36,6 +36,10 @@ res/                 布局、图标、字符串等资源
 src/                 Java 源码
 ```
 
+## 许可
+
+本项目使用 MIT 许可，见 [LICENSE](LICENSE)。拼音词库数据来自 MIT 许可的 pypinyin 与 jieba，声明见 `assets/dictionary/NOTICE.txt`。
+
 ## 隐私
 
 不申请网络权限，不保存输入历史，设置仅保存在本机。
