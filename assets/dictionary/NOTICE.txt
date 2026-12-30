@@ -1,0 +1,33 @@
+RAND键盘 离线拼音基础词库数据来源与许可声明
+
+本目录中的 pinyin_words.dat 是由以下开源项目的读音/词频数据整理生成的基础词库，
+仅在构建阶段使用，应用运行时不依赖这些项目，也不联网：
+
+1. pypinyin（https://github.com/mozillazg/python-pinyin）
+   拼音读音数据（含 phrases_dict / pinyin_dict）
+   The MIT License (MIT)
+   Copyright (c) 2016 mozillazg, 闲耘 <hotoo.cn@gmail.com>
+
+2. jieba（https://github.com/fxsjy/jieba）
+   中文词条及词频数据
+   The MIT License (MIT)
+   Copyright (c) 2013 fxsjy
+
+MIT License 许可文本：
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

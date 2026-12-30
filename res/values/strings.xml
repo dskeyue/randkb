@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">RAND键盘</string>
+    <string name="ime_name">RAND键盘</string>
+    <string name="subtype_label">随机数字 / 英文 / 中文拼音</string>
+
+    <!-- 键盘按钮 -->
+    <string name="shuffle">重新随机</string>
+    <string name="backspace">退格</string>
+    <string name="mode_random_short">123</string>
+    <string name="mode_english_short">EN</string>
+    <string name="mode_random">随机数字模式</string>
+    <string name="mode_english">英文模式</string>
+    <string name="mode_pinyin">中文拼音模式</string>
+    <string name="key_symbol">符</string>
+    <string name="key_123">123</string>
+    <string name="key_en">英</string>
+    <string name="key_zh">中</string>
+    <string name="key_lang">中/英</string>
+    <string name="key_split">分词</string>
+    <string name="key_enter">↵</string>
+    <string name="key_comma">,</string>
+    <string name="key_period">.</string>
+    <string name="key_comma_desc">逗号</string>
+    <string name="key_period_desc">句号</string>
+    <string name="key_shuffle">↻</string>
+    <string name="key_return">返回</string>
+    <string name="key_shift">切换大小写</string>
+    <string name="key_caps_lock">大写锁定</string>
+    <string name="key_symbols">符号</string>
+    <string name="key_letters">字母</string>
+    <string name="key_space">空格</string>
+    <string name="pinyin_hint">输入拼音</string>
+    <string name="toolbar_pull_hint">↓ 下滑收起键盘</string>
+    <string name="pinyin_no_candidate">无候选</string>
+    <string name="pinyin_cursor_left">拼音光标左移</string>
+    <string name="pinyin_cursor_right">拼音光标右移</string>
+    <string name="action_done">完成</string>
+    <string name="action_go">前往</string>
+    <string name="action_search">搜索</string>
+    <string name="action_next">下一个</string>
+    <string name="action_send">发送</string>
+    <string name="action_previous">上一个</string>
+
+    <!-- 设置页 -->
+    <string name="settings">设置</string>
+    <string name="section_theme">主题</string>
+    <string name="section_feedback">按键反馈</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="vibrate_section">震动反馈（可分别关闭）</string>
+    <string name="vibrate_digit">数字按键</string>
+    <string name="vibrate_english">英文/拼音字母键</string>
+    <string name="vibrate_backspace">退格按钮</string>
+    <string name="vibrate_done">完成按钮</string>
+    <string name="sound_key">按键音效（使用系统音效）</string>
+    <string name="reset_settings">恢复默认设置</string>
+    <string name="reset_title">恢复默认设置？</string>
+    <string name="reset_message">主题和反馈设置将恢复为默认值。</string>
+    <string name="reset_done">已恢复默认设置</string>
+    <string name="version_info">版本 %1$s（versionCode %2$d）</string>
+    <string name="privacy_note">隐私说明：所有设置只保存在本机，不联网、不收集数据，也不保存任何输入内容。拼音词库完全离线读取，组合拼音只保留在当前输入过程，候选确认后即丢弃。键盘窗口启用了 FLAG_SECURE，防止屏幕录制获取输入内容。</string>
+
+    <!-- 引导页 -->
+    <string name="enable_ime">启用输入法</string>
+    <string name="pick_ime">选择输入法</string>
+    <string name="guide_desc">1. 点“启用输入法”，在系统里开启“%1$s”。\n2. 点“选择输入法”，切换到它。\n3. 在任意输入框弹出键盘即可使用。\n\n数字界面：“↻”重新打乱数字，“返回”切到英文界面；英文/中文界面底部一行可切“符/123/中英”，中文界面输入拼音后点候选词即可上屏；“分词”键可插入拼音分隔符。\n\n注意：银行/支付 App 自带安全键盘时不会调用本输入法。</string>
+    <string name="status_prefix">输入法：%1$s　｜　当前：%2$s</string>
+    <string name="status_enabled">已启用</string>
+    <string name="status_disabled">未启用</string>
+    <string name="status_selected">%1$s</string>
+    <string name="status_not_selected">不是 %1$s</string>
+    <string name="status_hint_enable">请点“启用输入法”，在系统设置中打开“%1$s”开关。</string>
+    <string name="status_hint_restricted_33">\nAndroid 13 及以上若开关是灰色的，请到 系统设置 → 应用 → %1$s → 允许受限设置。</string>
+    <string name="status_hint_pick">请点“选择输入法”，切换为“%1$s”。</string>
+    <string name="status_hint_ready">已就绪：在任意输入框弹出键盘即可使用。</string>
+</resources>
